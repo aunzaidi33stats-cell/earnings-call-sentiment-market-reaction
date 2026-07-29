@@ -126,20 +126,27 @@ The 1-day model produced the highest R², suggesting that earnings call sentimen
 
 ## Power BI Dashboard
 
-A three-page interactive Power BI dashboard was developed.
+A three-page interactive Power BI dashboard was developed to explore sentiment patterns and short-term market reactions.
 
 ### Page 1 — Executive Overview
-Provides key KPIs, company comparisons, sentiment indicators, abnormal returns, and interactive company/quarter filters.
+
+Provides key KPIs, company-level sentiment comparisons, abnormal returns, and interactive company and quarter filters.
+
+![Executive Overview](dashboard_pg_1.png)
 
 ### Page 2 — Sentiment Analysis
-Explores quarterly and company-level patterns in Net Sentiment and FinBERT sentiment.
+
+Analyzes company-wise and quarterly patterns in Net Sentiment and FinBERT sentiment scores.
+
+![Sentiment Analysis](dashboard_pg_2.png)
 
 ### Page 3 — Market Reaction
-Examines abnormal returns across companies and includes a scatter plot showing the relationship between Net Sentiment and 1-day abnormal returns.
 
-The `.pbix` file is included in this repository.
+Examines 1-day, 3-day, and 5-day abnormal returns and the relationship between earnings call sentiment and market reaction.
 
----
+![Market Reaction](dashboard_pg_3.png)
+
+
 
 ## Repository Contents
 
